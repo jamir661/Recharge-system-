@@ -1,0 +1,12 @@
+recharge_system/
+│── config.php
+│── register.php
+│── login.php
+│── logout.php
+│── index.php
+│── history.php
+│── admin.php
+│── transactions.php
+│── admin_transactions.php
+│── sql/
+│    └── recharge_system.sql   (Database Dump)
